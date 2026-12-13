@@ -57,11 +57,11 @@ OpenCode’da `/sql-analiz HesapRepository.java` komutunu kendi dosya yolunla de
 | `/analiz IS-42` | İş kuralları, karar tablosu ve testler |
 | `/teknik-analiz IS-42` | İş kurallarının koddaki karşılıkları |
 | `/planla IS-42` | Değişiklik ve doğrulama planı |
-| `/proje-olustur tahsilat-service tr.ornek.tahsilat e-haciz` | Referanstan yeni proje iskeleti |
+| `/proje-olustur siparis-service com.example.siparis stok-servisi` | Referanstan yeni proje iskeleti |
 
 ### Referans projeden iskelet
 
-[Temsili referans dosyasını](knowledge/reference-projects/e-haciz.md) çalışma dizininde aynı göreli yola kopyala. Kaynak yollarını kendi ortamına göre düzelt. Komut, hedef alt klasörü çalışma dizininde oluşturmayı ister. Kaynak projenin kendisi bu pakete dahil değildir.
+[Temsili referans dosyasını](knowledge/reference-projects/stok-servisi.md) çalışma dizininde aynı göreli yola kopyala. Kaynak yollarını kendi ortamına göre düzelt. Komut, hedef alt klasörü çalışma dizininde oluşturmayı ister. Kaynak projenin kendisi bu pakete dahil değildir.
 
 ## Katkı ve sürümler
 
