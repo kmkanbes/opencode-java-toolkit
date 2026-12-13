@@ -1,0 +1,17 @@
+# Yerel çalışma verileri
+/.opencode/
+/tasks/
+/docs/kurallar/
+/templates/tasks/*
+!/templates/tasks/DEMO-1/
+/templates/tasks/DEMO-1/*
+!/templates/tasks/DEMO-1/01-is-analizi.md
+.env
+.env.*
+*.log
+*.hprof
+*.jfr
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
